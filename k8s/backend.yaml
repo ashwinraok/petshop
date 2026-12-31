@@ -9,7 +9,7 @@ spec:
     spec:
       containers:
         - name: flask-backend
-          image: ashwin2030/petshop-backend:2
+          image: ashwin2030/petshop-backend:4
           env:
             - name: DB_PASSWORD
               valueFrom: {secretKeyRef: {name: mysql-secret, key: password}}
