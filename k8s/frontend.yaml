@@ -24,7 +24,7 @@ spec:
           args: ["s3", "cp", "s3://projectfinal-s3-bucket/$(S3_KEY)", "/html/index.html"]
           env:
             - {name: AWS_REGION, value: ap-south-1}
-            - {name: S3_KEY, value: releases/4/index.html}
+            - {name: S3_KEY, value: releases/6/index.html}
           volumeMounts: [{name: html, mountPath: /html}]
       containers:
         - name: nginx
